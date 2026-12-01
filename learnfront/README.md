@@ -9,13 +9,7 @@ bun install
 To run:
 
 ```bash
-bun run index.ts
+bun run dev
 ```
 
-This project was created using `bun init` in bun v1.4.2. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
-
-
-bun run dev
-
-
--install : bun i
+With npm: `npm install`, then `npm run dev`.

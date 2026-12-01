@@ -1,4 +1,5 @@
 import { createApp } from 'vue';
+import './style.scss';
  
 import { createMemoryHistory, createWebHashHistory, createWebHistory, createRouter } from 'vue-router';
  

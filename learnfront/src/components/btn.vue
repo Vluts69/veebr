@@ -2,10 +2,6 @@
 import { computed } from 'vue';
 
 let props = defineProps({
-    class: {
-        type: String,
-        default: ''
-    },
     color: {
         type: String,
         validator(value, props) {
@@ -28,7 +24,7 @@ let props = defineProps({
     }
 });
 
-let cssClass = computed(() => props.class + ' is-' + props.color)
+let cssClass = computed(() => props.color ? 'is-' + props.color : '')
 </script>
 <template>
     <button class="button" :class="cssClass">
